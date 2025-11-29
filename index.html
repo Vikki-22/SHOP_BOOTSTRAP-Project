@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link rel="stylesheet" href="shop.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <div class="con1">
+    <div class="container ">
+      <nav class="navbar navbar-expand-lg  bg-primary-subtle text-dark rounded-pill " class="navbar">
+        <div class="container  ">
+          <a class="navbar-brand ms-3 " href="#"><i class="bi bi-shop-window"></i></a>
+          <a class="navbar-brand " href="#">Stuffsus</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse ms-5" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-5">
+              <li class="nav-item ms-5">
+                <a class="nav-link active ms-5" aria-current="page" href="#">Brands</a>
+              </li>
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Shop</a>
+                </li>
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Blog</a>
+                  </li>
+
+                </ul>
+                <form class="d-flex ms-5" role="search">
+                  <button class="btn btn-outline-success ms-5  rounded-pill" type="submit">🔍</button>
+                </form>
+                <a class="navbar-brand ms-5 " href="#"> <i class="bi bi-cart-check-fill ms-5"></i></a>
+
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class=" container ">
+      <div class="row">
+        <div class="col ">
+          <p class="color  align-items-center ">Shop</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  <div class="container  m-auto row bg-warning-subtle rounded-4 " >
+    <div class="container  rounded-5" style="margin-top: -50px;"  >
+      <nav class="navbar navbar-expand-sm bg-primary-subtle text-dark rounded-4">
+        <div class="container-fluid ">
+          <a class="navbar-brand ms-2 " href="#">Give All You Need</a>
+          <form class="d-flex lh-lg" role="search">
+            <input class="form-control me-2" type="search" placeholder="🔍 Search on Stuffsus" aria-label="Search" />
+            <button class="btn  btn-outline-primary text-dark rounded-pill bt1" type="submit">Search</button>
+          </form>
+        </div>
+      </nav>
+    </div>
+
+
+    <div class="container-fluid mt-2">
+      <div class="container-fluid m-auto  ">
+        
+        <div class="row align-items-start ">
+          <div class="col-sm-6 col-md-6  col-lg-3">
+            <h1 class="text-dark align-items-end ms-4">Category</h1>
+            <div class="row d-flex flex-column align-items-start justify-content-start">
+
+              <!-- Example single danger button -->
+              <div class="btn-group ">
+                <button type="button" class="btn  dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                  All Product
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">🏡For Home</a></li>
+                  <li><a class="dropdown-item" href="#">🎶For Music</a></li>
+                  <li><a class="dropdown-item" href="#">📳For Phone</a></li>
+                  <li><a class="dropdown-item" href="#">🫙For Storage</a></li>
+                </ul>
+              </div>
+              <div class="btn-group">
+                <button type="button" class="btn  dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                  New Arrival
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">🏡For Home</a></li>
+                  <li><a class="dropdown-item" href="#">🎶For Music</a></li>
+                  <li><a class="dropdown-item" href="#">📳For Phone</a></li>
+                  <li><a class="dropdown-item" href="#">🫙For Storage</a></li>
+                </ul>
+              </div>
+              <div class="btn-group">
+                <button type="button" class="btn text-black  dropdown-toggle" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Best Seller
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">🏡For Home</a></li>
+                  <li><a class="dropdown-item" href="#">🎶For Music</a></li>
+                  <li><a class="dropdown-item" href="#">📳For Phone</a></li>
+                  <li><a class="dropdown-item" href="#">🫙For Storage</a></li>
+                </ul>
+              </div>
+              <div class="btn-group">
+                <button type="button" class="btn  dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                  On Discount
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">🏡For Home</a></li>
+                  <li><a class="dropdown-item" href="#">🎶For Music</a></li>
+                  <li><a class="dropdown-item" href="#">📳For Phone</a></li>
+                  <li><a class="dropdown-item" href="#">🫙For Storage</a></li>
+                </ul>
+              </div>
+            </div>
+
+          </div  >
+
+
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/cctv.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">CCTV</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(2.9k Reviews)</p> 
+                  <h4>$30</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+            <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/mobile.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Mobile</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(1.9k Reviews)</p> 
+                  <h4>$10</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/laptop.jpg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Laptop</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 5(4.8k Reviews)</p> 
+                  <h4>$50</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        <div class="row align-items-start">
+           <div class="col-sm-6 col-md-6  col-lg-3">
+             <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/laptop.jpg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Laptop</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 5(4.8k Reviews)</p> 
+                  <h4>$50</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+
+
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/projector.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Projector</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 2.8(1.9k Reviews)</p> 
+                  <h4>$15</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+            <div class=" col-sm-6 col-md-6 gap-2 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/cctv.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">CCTV</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(4k Reviews)</p> 
+                  <h4>$30</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/blue.jpg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Bluetooth</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(1.9k Reviews)</p> 
+                  <h4>$10</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="row align-items-start">
+          <div class="col-sm-6 col-md-6  col-lg-3">
+             <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/blue.jpg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Bluetooth</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(1.9k Reviews)</p> 
+                  <h4>$10</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+
+          
+
+
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/mobile.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Mobile</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3(3k Reviews)</p> 
+                  <h4>$20</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+            <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/laptop.jpg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Laptop</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 5(4k Reviews)</p> 
+                  <h4>$50</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <div class=" col-sm-6 col-md-6 col-lg-3 ">
+            <div class="card m-2  " style="width: 14rem;">
+              <img src="assets/images/cctv.jpeg" height="200px" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">CCTV</i></h5>
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                  card’s content.</p>
+                  <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 4.8(4k Reviews)</p> 
+                  <h4>$30</h4>
+                  
+                </div>
+                <div class="d-flex b gap-2 btt">
+                  <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                  <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div  >
+          </div>
+        </div>
+      </div>
+      <br><br>
+    </div>
+
+  </div>
+  <hr>
+  <br>
+  <div class="container bg-body-secondary rounded-4">
+    <br>
+    <h1 class="text-black  me-5">Explore our recomendations</h1>
+    <br>
+    <div class="container text-center">
+      <div class="row m-auto align-items-end">
+        <div class="col">
+          <div class="card m-2" style="width: 16rem;">
+            <img src="assets/images/cctv.jpeg" class="card-img-top" height="200px"  alt=" card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Laptop</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                content.</p>
+                <div class=" d-flex justify-content-between"> 
+                  <p>⭐ 4.8(4k Reviews)</p> 
+                  <h4>$30</h4>
+                  
+                </div>
+              <div class="d-flex ms-2 b gap-2 btt">
+                <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card m-2" style="width: 16rem;">
+            <img src="assets/images/laptop.jpg" class="card-img-top" height="200px" alt="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Laptop</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                content.</p>
+                 <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 5(4.8k Reviews)</p> 
+                  <h4>$50</h4>
+                  
+                </div>
+              <div class="d-flex ms-2 b gap-2 btt">
+                <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card m-2" style="width: 16rem;">
+            <img src="assets/images/laptop.jpg" class="card-img-top" height="200px"  alt=" card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Laptop</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                content.</p>
+                <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 5(4.8k Reviews)</p> 
+                  <h4>$50</h4>
+                  
+                </div>
+              <div class="d-flex ms-2 b gap-2 btt">
+                <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card m-2 " style="width: 16rem;">
+            <img src="assets/images/blue.jpg" height="200px" class="card-img-top" alt="card-img-top">
+            <div class="card-body">
+              <h5 class="card-title">Laptop</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                content.</p>
+                <div class=" d-flex justify-content-around"> 
+                  <p>⭐ 3.5(1.9k Reviews)</p> 
+                  <h4>$10</h4>
+                  
+                </div>
+              <div class="d-flex ms-2 b gap-2 btt ">
+                <a href="#" class="btn btn-light border-3 rounded-pill ">Add to Chart</a>
+                <a href="#" class="btn btn-dark border-3 rounded-pill">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div><br>
+  </div>
+
+  <br>
+  <br>
+  <!--  footer start -->
+<div class="container m-auto">
+  <div class="row  border-2 bg-dark justify-content-center text-light  rounded-4">
+    <div class=" col-sm-6 col-md-6  col-lg-6">
+      <br> <br>
+      <h1>Ready to Get <br>
+       Our New Stuff</h1>
+       <br>
+       
+      <div class="d-flex justify-content-center rounded-3 bg-light w-75  p-1 h-25">
+        <input class="form-control h-75 mt-2 rounded-3" id="text" type="text" placeholder="Your Email" inputmode="email"> <button type="button" class="btn mt-2 h-75 btn-dark ms-2 rounded-3 bg-dark">Send</button>
+      </div>
+      <br><br>
+    </div>
+   
+      <div class="col-sm-6 col-md-6 col-lg-5">
+        <br><br><br><br>
+        <h5>Stuffus for Homes Needs</h5>
+        <p> Lorem ipsum dolor, sit amet consectetur adipisicing elit. suscipit reiciendis porro natus voluptatum quibusdam nesciunt id enim autem animi vero repellat! Pariatur, aliquid.</p>
+      </div>
+    </div>
+  </div>
+    <!-- footer end -->
+     <br>
+     <!-- footer strat -->
+      <br>
+      <div class="container ">
+  <div class="row ">
+    <div class="col-sm-6 col-md-6 col-lg-6 gap-5 d-flex align-items-start">
+      <div>
+        <h3>About</h3>
+        <p>Blog</p>
+        <p>Meet The Team</p>
+        <p>Contact Us</p>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <p>Contact Us</p>
+        <p>Shipping</p>
+        <p>Return</p>
+        <p>FAQ</p>
+      </div>
+    </div>
+    
+    <div class="col-sm-6 col-md-6 col-lg-6 ">
+      <br><br> <br> <br>
+         <h3 class="d-flex d-flex justify-content-end gap-4 align-items-center">Socail Media</h3>
+         <div class="d-flex justify-content-end gap-3 align-items-center">
+           <i class="bi bi-twitter-x text-black"></i> <i class="bi bi-facebook text-black"></i> <i class="text-black bi bi-linkedin"></i> <i class="text-black bi bi-instagram"></i>
+          </div>
+    </div>
+  </div>
+</div>
+<br>
+      <!-- footer end -->
+       <hr>
+       
+       <!-- line  -->
+        <div class="container">
+  <div class="row ">
+    <div class="col-sm-6 col-md-6 col-lg-6">
+      <h5>Copyright By vikkichandrawanshi@gmail.com</h5>
+    </div>
+  
+    <div class="col-sm-6 col-md-6 col-lg-6 d-flex justify-content-end gap-4 align-items-center">
+      <p> Teams of Services</p>
+      <p> Privacy Policy</p>
+    </div>
+  </div>
+</div>
+
+<br>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.con1 {
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.162);
+    background-blend-mode: darken;
+    width: 100%;
+    background-image: url("assets/images/shop.jpg");
+
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+.color {
+    display: flex;
+    justify-content: center;
+    justify-items: end;
+    height: 125%;
+    width: 100%;
+    font-weight: bolder;
+    font-size: 280px;
+    color: rgb(255, 255, 255);
+}
+
+@media screen and (max-width: 768px) {
+
+    /* Styles applied only when the screen width is 768px or wider */
+    .color {
+        font-size: 170px;
+        justify-content: center;
+        justify-items: end;
+        height: 115%;
+        width: 100%;
+        font-weight: bolder;
+
+        color: rgb(255, 255, 255);
+    }
+
+    .card{
+        width: 10rem;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    /* Styles applied only when the screen width is 768px or wider */
+    .color {
+        font-size: 130px;
+        justify-content: center;
+        justify-items: end;
+        height: 110%;
+        width: 100%;
+        font-weight: bolder;
+
+        color: rgb(255, 255, 255);
+    }
+}
+
+@media screen and (max-width: 320px) {
+
+    /* Styles applied only when the screen width is 768px or wider */
+    .color {
+        font-size: 100px;
+        justify-content: center;
+        justify-items: end;
+        height: 100%;
+        width: 100%;
+        font-weight: bolder;
+
+        color: rgb(255, 255, 255);
+    }
+}
+
+.card:hover{
+    transform: scale(1.05);
+    transition-duration: 0.2s;
+    transition-delay: 0.1s;
+    cursor: pointer;
+}
+
+i {
+    font-size: 25px;
+    color: black;
+
+}
+
+.ab {
+    margin-top: -50px;
+}
+
+.bt1 {
+
+    width: 100px;
+}
+
+.b a {
+    width: 100px;
+    font-size: 12px;
+}
+
+.btt a {
+    font-size: 10px;
+}
+.bbb{
+    margin-top: -100px;
+}
